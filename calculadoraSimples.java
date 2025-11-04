@@ -18,14 +18,17 @@ public class calculadoraSimples {
             System.out.println("Você escolheu soma, logo: " + (n1 + n2));
         }
         else if (operador== '-') {
-            System.out.println("Você escolheu subtração, logo: " + (n1 + n2));
-        } else if (operador=='*') {
+            System.out.println("Você escolheu subtração, logo: " + (n1 - n2));
+        }
+        else if (operador=='*') {
             System.out.println("Você escolheu multiplicação, logo: " + (n1 * n2));
         }
-
+        else if (operador=='/'){
+            System.out.println("Você escolheu divisão, logo: "+(n1/n2));
+            
 
         }
 
     }
     }
-}
+
